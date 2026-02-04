@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block header %}
+
+{%- if admin -%}
+<a href="{{ url_for('auth.logout') }}">logout</a>
+<a href="{{ url_for('auth.auth_admin') }}">Admin</a>
+        
+{%- endif %}
+
+
+{% endblock %}
+
+
+{% block content %}
+    <h1>Home</h1>
+    <p class="important">
+      Welcome to my awesome homepage.
+    </p>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+{% block header %}
+<a href="{{ url_for('auth.logout') }}">logout</a>
+
+{% endblock %}
+
+
+{% block content %}
+    <h1>Dashboard</h1>
+    <p>Mis 5 favoritos</p>
+    {% for item in data %}
+        <p>{{ item['name'] }}</p>
+        <img src="{{ item['image'] }}" alt="">
+    
+    {% endfor %}
+    
+{% endblock %}
